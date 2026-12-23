@@ -11,7 +11,7 @@ Bu dosya projenin TEK doğruluk kaynağıdır. Her oturumda buna uy; burada yaza
 
 ## Teknik kurallar
 - Saf HTML + CSS + vanilla JS. Build aracı yok.
-- Kütüphaneler sadece yerel kopya olarak `assets/js/vendor/`: GSAP + ScrollTrigger. Başka kütüphane ekleme, önce sor.
+- Animasyonlar vanilla JS ve CSS ile; harici kütüphane yok.
 - `fetch()` ile HTML parçası YÜKLEME (file:// altında bozulur). Ortak navbar/footer/perde `components.js` içinde JS template string ile basılır.
 - Fontlar `assets/fonts/` içinde self-host woff2. Türkçe karakterler (ç ğ ı İ ö ş ü) mutlaka desteklenmeli, kontrol et.
 - Derinlik önce 2D ile (SVG gradyan, gölge, perspektif çizim). CSS 3D transform sadece gerektiğinde (ör. galeride kalkan karo). Three.js kullanma.
@@ -24,13 +24,11 @@ Bu dosya projenin TEK doğruluk kaynağıdır. Her oturumda buna uy; burada yaza
 index.html                 → Gişe: dil seçim girişi (TR / EN bileti)
 tr/ & en/                  → index, about, projects, gallery, blog, blog-1, blog-2, blog-3, contact (.html)
 assets/css/tokens.css      → renk, font, boşluk, süre değişkenleri
-assets/css/base.css        → reset, tipografi, layout yardımcıları
-assets/css/components.css  → navbar, maskot, perde, kartlar, butonlar
+assets/css/menu-perde.css  → mobil menü + perde (base.css/components.css kaldırıldı)
 assets/css/footer.css      → ortak imzalı footer (bütün sayfalar)
 assets/css/pages/*.css     → sayfaya özel stiller
 assets/js/components.js    → navbar + maskot + dil değiştirici + perde geçişi + footer
 assets/js/pages/*.js       → sayfaya özel etkileşimler
-assets/js/vendor/          → gsap.min.js, ScrollTrigger.min.js
 assets/fonts/  assets/img/{about,projects,gallery,blog,maskot}/
 referans/                  → onaylı tasarım ekran görüntüleri (siteye dahil değil)
 content/ICERIK.md          → tüm metinler buradan alınır (kendin metin uydurma)

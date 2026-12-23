@@ -1,96 +1,50 @@
-# roze's world — Dijital Sirk
+# roze's world — A Digital Circus
 
-> Bir bilgisayarın içinde kurulmuş, sabaha kadar ışıkları sönmeyen küçük bir sirk.
+> A tiny circus built inside a computer, with lights that never go out.
 
-**roze's world**, Rozerin Aktaş'ın kişisel web sitesi. Site ziyaretçiyi bir sirk çadırının önüne getirir. Ziyaretçi aşağı kaydırdıkça çadıra yaklaşır, kapıdan içeri girer ve sahnede sırayla hakkımdaki bilgileri, projelerimi, fotoğraflarımı ve yazılarımı görür. Site Türkçe ve İngilizce iki dilde, her sayfası ayrı bir HTML dosyası olarak hazırlandı.
+**roze's world** is the personal website of Rozerin Aktaş. You arrive in front of a circus tent, and as you scroll you step inside to explore my story, projects, photos and writing. The site is available in Turkish and English, and every page is its own HTML file.
 
----
+## Inspiration
 
-## İlham
+The starting idea was a "digital circus": bright, toy-like, a little uncanny. The mood is inspired by **The Amazing Digital Circus**. All illustrations, characters and scenes were designed for this project.
 
-Çıkış noktası "dijital sirk" fikriydi: parlak, oyuncak gibi, biraz da tekinsiz bir eğlence dünyası. Bu atmosferi en çok **The Amazing Digital Circus**'ta sevdim ve sitenin ruh hâlini oradan aldım. Sitedeki bütün çizimler, karakterler ve sahneler projeye özel olarak tasarlandı.
+It also draws on:
+- vintage circus posters
+- fairground objects
+- retro game select screens
+- sunset light
 
-Bunun yanında şu kaynaklardan beslendim:
+## Design language
 
-- **Klasik sirk afişleri:** kalın serifli başlıklar, ampullü marki yazılar, kırmızı-krem çadır şeritleri.
-- **Lunapark ve panayır objeleri:** gişe ve bilet, güç ölçer kuleleri, hokkabaz topları, cambaz ipi.
-- **Eski oyun ekranları:** karakter seçme ekranı, pikselli yazılar, tarama çizgileri ve 8-bit sesler.
-- **Gün batımı ışığı:** mordan pembeye, oradan turuncuya akan gökyüzü.
+- **Motion:** smooth, animated 2D with soft gradients and gentle, continuous movement
+- **Palette:** a purple-to-orange sunset sky, circus red, gold light and deep night purple
+- **Typography:** a classic poster serif for headings, pixel fonts for the projects, a handwritten signature in the footer
+- **Recurring motifs:** a curved checkerboard floor, swaying spotlights, flickering bulbs, hand-drawn frames and a mascot that roams the screen
 
-## Tasarım dili
+## Pages
 
-**Hareket.** Site "çizgi film gibi akan bir 2D" olarak düşünüldü. Düz renkli sticker görünümü yerine her yerde renk geçişleri, ışık, gölge ve yumuşak, kesintisiz hareket var. Animasyonlar sakin ve akışkan tutuldu. Hiçbir şey birden sıçramıyor.
-
-**Renkler**
-
-| Kullanım | Renk |
+| Page | Scene |
 |---|---|
-| Gökyüzü geçişi | `#0E0726 → #2A0D57 → #6A1B7A → #C6306E → #FF8A3D → #FFC66B` |
-| Çadır kırmızısı | `#FF5A66 → #A3122A` |
-| Altın ve ışık | `#FFC24B`, `#FFE7A3` |
-| Gece moru (karo, zemin) | `#1A0B33`, `#140629` |
-| Soğuk vurgu | `#7FE7FF` |
+| Home | Scroll to walk up to the tent and step inside |
+| About | An artist on stage: a tightrope timeline, strength-tester skills and juggling interests |
+| Projects | A rotating podium, like a game's character select screen |
+| Gallery | A diamond tile wall that lifts each photo into view |
+| Blog | Posters taped to a board, filterable by category |
+| Contact | A ticket booth: the contact form is a ticket that gets stamped when sent |
 
-**Tipografi.** Her yazı tipinin sitede tek bir görevi var:
+## Tech
 
-| Yazı tipi | Nerede |
-|---|---|
-| Alfa Slab One | Girişteki büyük isim (bordo boya lekeleriyle) |
-| Abril Fatface | Bölüm başlıkları |
-| Bungee | Küçük etiketler ve tabelalar |
-| Pixelify Sans + VT323 | Projeler bölümü (oyun ekranı hissi) |
-| Lora | Blog yazılarının metni |
-| Monoton | Neon tabelalar |
-| Mrs Saint Delafield | Footer'daki imza |
-| Space Grotesk | Gövde metni |
+- Plain HTML, CSS and JavaScript, with no libraries or build tools
+- Turkish pages are in `tr/`, English pages in `en/`
+- Responsive on phone, tablet and desktop
+- Keyboard accessible, and respects "reduce motion" settings
+- No setup: open `index.html` and it runs, even offline
 
-**Tekrar eden motifler.** Bütün sayfalarda şu öğeler var:
+## Process
 
-- Ufku hafif kavisli, dünya gibi görünen karo zemin
-- Sallanan spot ışıkları
-- Düzensiz yanıp sönen ampuller
-- Elle sarı kalemle çizilmiş çerçeveler
-- Yıldız biçimli fare imleci
-- Siteyi gezen maskot. Maskot ekranda dolaşır, imleç dokununca kaçar, menüdeki yazıları yiyip geri tükürür.
+Each page was designed as a preview first and then built. I worked with AI tools (Claude and Claude Code), and the design was reviewed with the **Impeccable** skill. The audit report is in `impeccable-raporu.md`.
 
-## Sayfalar
-
-| Sayfa | Mekân | Öne çıkan etkileşim |
-|---|---|---|
-| Anasayfa | Çadırın önü ve içi | Kaydırdıkça çadır ortalanır, kapıya yaklaşılır ve içeri girilir |
-| Hakkımda | Sahnedeki sanatçı | Süslü çerçeveli vesikalık. Eğitimde ipte yürüyen bir cambaz, yeteneklerde güç ölçer kuleleri, ilgi alanlarında hokkabaz topları |
-| Projeler | Karo zeminli sahne | Araba seçme ekranı gibi dönen podyum, oyun paneli, 8-bit sesler, detay penceresi |
-| Galeri | Karo duvar | Baklava karolar, ortadakileri büyüten "camgöz" etkisi, süzülen parıltılar. Tıklanan karo havaya kalkıp büyür |
-| Blog | Pano | Bantla asılmış, rüzgârda dalgalanan afişler, bilet şeklinde kategori filtreleri. Yazılarda yanan fitil biçiminde okuma çubuğu |
-| İletişim | Gişe | Bilet şeklinde form: gönderilince "GÖNDERİLDİ" damgası vurulur, koçan kopar. Ampullü çerçevede harita, neon tabelalar |
-
-## Teknik
-
-- **Kod:** Saf HTML, CSS ve JavaScript. Harici bir kütüphane ya da derleme aracı yok.
-- **Diller:** Türkçe sayfalar `tr/`, İngilizce sayfalar `en/` klasöründe, dosya adları aynı. Kökteki `index.html` ziyaretçiyi tarayıcısının diline göre yönlendirir.
-- **Görseller:** Çizimlerin çoğu (çadır, zemin, çerçeveler) kodun içine SVG olarak yazıldı. Fotoğraflar WebP formatında.
-- **Kurulum gerekmez:** Klasörü indirip `index.html`'e çift tıklamak yeterli. Fontlar da proje içinde, yani internet olmadan da çalışır. Sadece iletişim formunun gönderimi ve harita internet ister.
-- **Ekran uyumu:** Telefonda, tablette ve masaüstünde çalışır. Telefonda ağır efektler sadeleşir, menü perde gibi açılır.
-- **Erişilebilirlik:** Site klavyeyle gezilebilir. Görünür odak çerçeveleri, "İçeriğe geç" bağlantısı ve açıklayıcı alt metinler var. Sistem ayarlarında "hareketi azalt" seçiliyse animasyonlar durur.
-
-```
-index.html        → dil yönlendirmesi
-tr/  en/          → sayfalar (index, about, projects, gallery, blog, blog-1..3, contact)
-assets/css/       → stiller
-assets/js/        → etkileşimler ve veri listeleri
-assets/fonts/     → yerel yazı tipleri
-assets/img/       → görseller, maskot, logo, imleç
-```
-
-## Süreç
-
-Tasarım önce ekran ekran önizleme olarak çizildi ve her sayfa onaylandıktan sonra koda aktarıldı. Bu süreçte yapay zekâ araçlarıyla (Claude ve Claude Code) birlikte çalıştım. Tasarım kararları ve son denetim **Impeccable** skill'i ile yapıldı. Denetim raporu `impeccable-raporu.md` dosyasında.
-
-Site, bir dersin vize projesi olarak hazırlandı.
-
-## Yazı tipleri
-
-Bütün yazı tipleri Google Fonts'tan alındı ve SIL Open Font License ile ücretsiz kullanılabiliyor: Alfa Slab One, Abril Fatface, Bungee, Pixelify Sans, VT323, Lora, Monoton, Mrs Saint Delafield, Space Grotesk.
+Made as a midterm project.
 
 ---
 
